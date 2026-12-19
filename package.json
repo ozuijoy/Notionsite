@@ -114,5 +114,11 @@
       "prettier --ignore-unknown --write",
       "eslint --fix"
     ]
+  },
+  "pnpm": {
+    "overrides": {
+      "react-pdf": "^11.1.0",
+      "pdfjs-dist": "^6.5.438"
+    }
   }
 }
